@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DavionXi · 作品集与读书笔记</title>
-<meta name="description" content="DavionXi 的作品集与读书笔记：竖版长图、法学经典笔记与数据可视化。">
+<title>DavionXi · 读书笔记</title>
+<meta name="description" content="DavionXi 的读书笔记：法哲学、法经济学与制度演化的五篇长读，含长图、手绘示意图与原文全文。">
 <meta name="theme-color" content="#0e0d0b">
 <style>
   :root {
@@ -86,19 +86,13 @@
   }
   .more:hover { border-color: var(--gold); }
 
-  .branch-card {
-    display: flex; align-items: center; justify-content: space-between; gap: 28px;
-    padding: 34px clamp(22px, 3vw, 42px);
-    border: 1px solid var(--line); border-radius: 4px;
-    background: linear-gradient(120deg, rgba(200, 164, 92, 0.07), rgba(200, 164, 92, 0) 55%);
-    text-decoration: none; color: var(--ink);
-    transition: border-color 0.3s ease, transform 0.3s ease;
+  .all-link { margin-top: 44px; text-align: center; }
+  .all-link a {
+    display: inline-block; padding-bottom: 5px;
+    font-size: 13px; letter-spacing: 0.16em; color: var(--gold); text-decoration: none;
+    border-bottom: 1px solid rgba(200, 164, 92, 0.35); transition: border-color 0.2s;
   }
-  .branch-card:hover { border-color: rgba(200, 164, 92, 0.55); transform: translateY(-2px); }
-  .b-eyebrow { font-size: 11px; letter-spacing: 0.28em; color: var(--gold); text-transform: uppercase; }
-  .b-title { font-family: var(--serif); font-size: clamp(20px, 2.4vw, 28px); letter-spacing: 0.06em; line-height: 1.5; margin-top: 12px; }
-  .b-desc { margin-top: 12px; font-size: 13px; letter-spacing: 0.04em; line-height: 1.8; color: var(--muted); }
-  .branch-go { flex: 0 0 auto; font-size: 13px; letter-spacing: 0.14em; color: var(--gold); white-space: nowrap; }
+  .all-link a:hover { border-color: var(--gold); }
 
   .site-foot { margin-top: 56px; border-top: 1px solid var(--line); padding: clamp(52px, 7vw, 80px) clamp(20px, 4vw, 40px) 34px; }
   .foot-in { max-width: 1160px; margin: 0 auto; display: flex; justify-content: space-between; gap: 36px; flex-wrap: wrap; }
@@ -120,6 +114,7 @@
   }
   .foot-bot a { color: var(--dim); text-decoration: none; transition: color 0.2s; }
   .foot-bot a:hover { color: var(--gold); }
+  .foot-bot b { color: var(--muted); font-weight: 500; letter-spacing: 0.04em; }
 
   .lightbox {
     position: fixed; inset: 0; z-index: 50;
@@ -138,9 +133,6 @@
 
   @media (max-width: 880px) {
     .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 16px; }
-  }
-  @media (max-width: 640px) {
-    .branch-card { flex-direction: column; align-items: flex-start; gap: 18px; }
   }
   @media (max-width: 520px) {
     .en { display: none; }
@@ -164,8 +156,7 @@
 <header class="site-head">
   <a class="mark" href="#top">DavionXi</a>
   <nav aria-label="主导航">
-    <a href="#works">作品</a>
-    <a href="notes/index.html">读书笔记</a>
+    <a href="#notes">读书笔记</a>
     <a href="#contact">联系</a>
   </nav>
 </header>
@@ -179,11 +170,11 @@
     <p class="meta">Visual essays · Data stories · Reading notes</p>
   </section>
 
-  <section id="works" class="works" aria-labelledby="works-title">
+  <section id="notes" class="works" aria-labelledby="notes-title">
     <div class="sec-head">
       <span class="num">01</span>
-      <h2 id="works-title">作品</h2>
-      <span class="en">Works</span>
+      <h2 id="notes-title">读书笔记</h2>
+      <span class="en">Reading Notes</span>
     </div>
     <div class="grid">
       <article class="card">
@@ -207,22 +198,7 @@
         <div class="cap"><span class="no">05</span><div><h3>法律简史</h3><p>桑本谦 · 法理学</p></div><a class="more" href="notes/sang.html">读全文 →</a></div>
       </article>
     </div>
-  </section>
-
-  <section id="notes" class="works" aria-labelledby="notes-title">
-    <div class="sec-head">
-      <span class="num">02</span>
-      <h2 id="notes-title">读书笔记</h2>
-      <span class="en">Reading Notes</span>
-    </div>
-    <a class="branch-card" href="notes/index.html">
-      <div>
-        <p class="b-eyebrow">Five long reads</p>
-        <p class="b-title">法哲学与制度演化的五篇长笔记</p>
-        <p class="b-desc">富勒 · 德沃金 · 波斯纳 · 科斯 · 桑本谦——全文、手绘示意图、共识与争议逐条列出。</p>
-      </div>
-      <span class="branch-go">进入读书笔记 →</span>
-    </a>
+    <p class="all-link"><a href="notes/index.html">全部读书笔记 · 目录与全文 →</a></p>
   </section>
 </main>
 
@@ -234,12 +210,12 @@
     </div>
     <ul class="links">
       <li><a href="https://github.com/DavionXi" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="v">github.com/DavionXi</span></a></li>
-      <li class="todo"><span class="k">小红书</span><span class="v">待补</span></li>
+      <li><a href="https://www.xiaohongshu.com/search_result?keyword=Davion%F0%9F%8D%B8" target="_blank" rel="noopener"><span class="k">小红书</span><span class="v">Davion🍸</span></a></li>
       <li class="todo"><span class="k">邮箱</span><span class="v">待补</span></li>
     </ul>
   </div>
   <div class="foot-bot">
-    <span>© 2027 DavionXi</span>
+    <span>© 2027 DavionXi · 总访问 <b id="busuanzi_value_site_pv">–</b> · 总访客 <b id="busuanzi_value_site_uv">–</b></span>
     <a href="#top">回到顶部 ↑</a>
   </div>
 </footer>
@@ -249,6 +225,7 @@
   <img alt="">
 </div>
 
+<script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 <script>
   (function () {
     var lb = document.getElementById('lightbox');

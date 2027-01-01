@@ -69,6 +69,7 @@
   .foot-in a { color: var(--dim); text-decoration: none; transition: color 0.2s; }
   .foot-in a:hover { color: var(--gold); }
   .foot-in .r { display: flex; gap: 22px; }
+  .foot-in b { color: var(--muted); font-weight: 500; letter-spacing: 0.04em; }
 
   @media (max-width: 560px) {
     .row { padding: 14px; gap: 16px; }
@@ -98,7 +99,7 @@
 <header class="site-head">
   <a class="mark" href="../index.html">DavionXi</a>
   <nav aria-label="主导航">
-    <a href="../index.html#works">作品</a>
+    <a href="../index.html">主页</a>
     <a href="./index.html" aria-current="page">读书笔记</a>
     <a href="../index.html#contact">联系</a>
   </nav>
@@ -168,7 +169,7 @@
 
 <footer class="site-foot">
   <div class="foot-in">
-    <span>© 2027 DavionXi</span>
+    <span>© 2027 DavionXi · 总访问 <b id="busuanzi_value_site_pv">–</b> · 总访客 <b id="busuanzi_value_site_uv">–</b></span>
     <span class="r">
       <a href="../index.html">返回主页</a>
       <a href="https://github.com/DavionXi" target="_blank" rel="noopener">GitHub</a>
@@ -176,5 +177,6 @@
     </span>
   </div>
 </footer>
+<script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>

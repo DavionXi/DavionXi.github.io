@@ -292,6 +292,8 @@ footer {
   border-top: 1px solid var(--rule);
   font-family: var(--sans); font-size: 12.5px; line-height: 1.85; color: var(--muted);
 }
+footer .views { display: block; margin-top: 4px; letter-spacing: 0.04em; }
+footer .views b { color: var(--ink2); font-weight: 600; }
 
 #toTop {
   position: fixed; right: 20px; bottom: 24px; z-index: 120;
