@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《社会成本问题》读书笔记｜科斯</title>
+<meta name="description" content="科斯《社会成本问题》读书笔记：相互性、交易成本与科斯定理。">
+<meta name="theme-color" content="#F5F2EA">
+<link rel="stylesheet" href="notes.css">
+</head>
+<body style="--accent:#2F5670">
+<div class="progress" id="progress"></div>
+<header>
+  <div class="wrap">
+    <a class="crumb" href="./index.html">读书笔记</a>
+    <div class="kicker mono">READING NOTES / 权利 · 交易成本 · 相互性</div>
+    <h1>社会成本问题</h1>
+    <p class="subtitle">The Problem of Social Cost —— 罗纳德·H. 科斯 著</p>
+    <div class="meta sans"><span>作者：<b>罗纳德·H. 科斯</b>（Ronald H. Coase，1910—2013）</span><span>发表：<b>《法学与经济学杂志》1960 年第 3 卷</b></span><span>性质：<b>论文，不是专著</b></span><span>荣誉：<b>1991 年诺贝尔经济学奖</b>（与《企业的性质》同为获奖依据）</span></div>
+    <div class="edition"><strong>形态辨析｜</strong>严格说这不是一本书，而是一篇 1960 年的论文。中文常收录于科斯文集《企业、市场与法律》（上海三联书店，1990）等，也常单独印行。本笔记对象是论文正文；文中牛与谷物的算术例子、四个普通法判例，均出自原文。</div>
+  </div>
+</header>
+<nav><div class="wrap"><a href="#s01">01 速览</a><a href="#s02">02 骨架</a><a href="#s03">03 精读</a><a href="#s04">04 机制</a><a href="#s05">05 意义</a><a href="#s06">06 共识</a><a href="#s07">07 争议</a><a href="#s08">08 读法与来源</a></div></nav>
+<main class="wrap">
+
+<section id="s01">
+  <div class="sec-head"><span class="sec-no mono">01</span><h2>一句话速览</h2><span class="hint">先给结论</span></div>
+  <p class="lead">科斯要推翻的是一种思考习惯：把外部性看成“甲害了乙，所以应当制止甲”。他说这搞错了方向。损害具有<em>相互性</em>——制止甲，就会损害乙。真正要问的是：<strong>允许甲损害乙，还是允许乙损害甲？关键在于避免较严重的损害。</strong></p>
+  <div class="quote">
+    “人们一般将该问题视为甲给乙造成损害，因而所要决定的是：如何制止甲？但这是错误的。我们正在分析的问题具有相互性，即避免对乙的损害将会使甲遭受损害。必须决定的真正问题是，是允许甲损害乙，还是允许乙损害甲？关键在于避免较严重的损害。”
+    <span class="src">科斯《社会成本问题》，龚柏华、张乃根合译；据公开译文核对，标点按排版统一。</span>
+  </div>
+  <p class="small">由此推出的著名结论常被叫作“科斯定理”：<b>若定价制度的运行毫无成本，权利无论初始界定给谁，当事人之间的交易都会把资源配置到产值最大的用途。</b>但科斯本人写这篇文章的重点，恰恰是后半段——现实里交易成本为正，所以制度安排极其重要。</p>
+</section>
+
+<section id="s02">
+  <div class="sec-head"><span class="sec-no mono">02</span><h2>文章骨架：三种解法，一个转向</h2><span class="hint">手写 SVG · 示意模型</span></div>
+  <p>全文的论证是从“庇古式干预”到“比较制度成本”的转向。图里的箭头表示论证关系，不表示历史上真按这个顺序发生。</p>
+  <figure>
+    <div class="figtitle">01 ｜ 外部性问题的三条处理路径</div>
+    <svg viewBox="0 0 960 430" role="img" aria-label="庇古干预、科斯谈判与正交易成本下的制度比较三种路径">
+      <rect x="0" y="0" width="960" height="430" fill="#FBF9F3"/>
+      <rect x="330" y="18" width="300" height="54" fill="#14231F"/>
+      <text x="480" y="50" text-anchor="middle" font-size="17" fill="#F3F0E8" font-family="Songti SC, SimSun, serif">工厂烟尘 / 牛吃谷物</text>
+      <line x1="480" y1="72" x2="480" y2="96" stroke="#2F5670" stroke-width="1.6"/>
+      <line x1="180" y1="96" x2="780" y2="96" stroke="#2F5670" stroke-width="1.6"/>
+      <line x1="180" y1="96" x2="180" y2="116" stroke="#2F5670" stroke-width="1.6" marker-end="url(#ar)"/>
+      <line x1="480" y1="96" x2="480" y2="116" stroke="#2F5670" stroke-width="1.6" marker-end="url(#ar)"/>
+      <line x1="780" y1="96" x2="780" y2="116" stroke="#A8462E" stroke-width="1.6" marker-end="url(#ar)"/>
+      <defs>
+        <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#2F5670"/></marker>
+        <marker id="ar2" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A8462E"/></marker>
+      </defs>
+      <rect x="60" y="120" width="240" height="120" fill="#EAE5D9" stroke="#C9C4B6"/>
+      <text x="180" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">庇古：政府干预</text>
+      <text x="180" y="176" text-anchor="middle" font-size="13" fill="#40504A">征税 / 赔偿 / 责令迁出</text>
+      <text x="180" y="201" text-anchor="middle" font-size="13" fill="#40504A">把私人成本提到社会成本</text>
+      <text x="180" y="226" text-anchor="middle" font-size="12" fill="#58635E">前提：甲是加害者</text>
+      <rect x="360" y="120" width="240" height="120" fill="#EAE5D9" stroke="#2F5670"/>
+      <text x="480" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">科斯：界定权利 + 谈判</text>
+      <text x="480" y="176" text-anchor="middle" font-size="13" fill="#40504A">谁有权损害谁？</text>
+      <text x="480" y="201" text-anchor="middle" font-size="13" fill="#40504A">交易成本为零 → 产值最大化</text>
+      <text x="480" y="226" text-anchor="middle" font-size="12" fill="#58635E">结果不受初始界定影响</text>
+      <rect x="660" y="120" width="240" height="120" fill="#EAE5D9" stroke="#A8462E"/>
+      <text x="780" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">现实：交易成本为正</text>
+      <text x="780" y="176" text-anchor="middle" font-size="13" fill="#40504A">谈判、组织、管制各有成本</text>
+      <text x="780" y="201" text-anchor="middle" font-size="13" fill="#40504A">要比较制度总成本</text>
+      <text x="780" y="226" text-anchor="middle" font-size="12" fill="#58635E">科斯真正关心的世界</text>
+      <line x1="180" y1="240" x2="180" y2="286" stroke="#2F5670" stroke-width="1.6" marker-end="url(#ar)"/>
+      <line x1="480" y1="240" x2="480" y2="286" stroke="#2F5670" stroke-width="1.6" marker-end="url(#ar)"/>
+      <line x1="780" y1="240" x2="780" y2="286" stroke="#A8462E" stroke-width="1.6" marker-end="url(#ar2)"/>
+      <rect x="120" y="290" width="720" height="104" fill="#12211D"/>
+      <text x="480" y="322" text-anchor="middle" font-size="16" font-weight="700" fill="#F3F0E8">真正的问题：谁有权做什么，以及哪种安排总成本更低</text>
+      <text x="480" y="350" text-anchor="middle" font-size="13" fill="#DCE4DF">“法院面临的迫切问题不是谁做什么，而是谁有权做什么。”</text>
+      <text x="480" y="374" text-anchor="middle" font-size="12" fill="#B4C4BB">相应译文见公开中译本；此处为转述</text>
+    </svg>
+    <figcaption>示意模型：按论文论证顺序绘制。<b>读法</b>：科斯不是“市场万能论者”，而是要求把政府、企业、市场放在同一张成本表上比较。</figcaption>
+  </figure>
+</section>
+
+<section id="s03">
+  <div class="sec-head"><span class="sec-no mono">03</span><h2>逐段精读：论文怎么一步步推出来</h2><span class="hint">据原文结构</span></div>
+  <h3>第一步：指出庇古方法的盲点</h3>
+  <p>庇古在《福利经济学》里把烟尘、污水等外部成本当作市场失灵的例证，解法是向加害者征税或责令赔偿、迁出。科斯说，这种做法<strong>掩盖了问题的实质</strong>：你制止了工厂的烟尘，工厂就受损；你保护了医生安静工作，糖果制造商就得停产。传统分析只看见一边。</p>
+  <h3>第二步：把问题改写为“相互性”</h3>
+  <p>科斯举了三个例子：糖果商的机器震动干扰医生、走失的牛损坏邻地谷物、河流污染导致鱼类死亡。每个例子的共同结构是：为了避免一种损害，必须制造另一种损害。因此判断标准不是“谁错了”，而是<strong>哪种损害更严重、哪种安排的产值更大</strong>。这是全文最重要的视角转换。</p>
+  <h3>第三步：养牛者与农夫的算术</h3>
+  <p>设牛群无围栏时会损坏谷物，谷物每吨 1 美元，修围栏年成本 9 美元。牛群规模与谷物损失的关系如下：</p>
+  <table class="tbl-stack">
+    <thead><tr><th style="width:30%">牛群头数</th><th style="width:30%">谷物年损失</th><th>每增加一头牛的边际损失</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">1</td><td>1 吨</td><td>1 吨</td></tr>
+      <tr><td class="mono">2</td><td>3 吨</td><td>2 吨</td></tr>
+      <tr><td class="mono">3</td><td>6 吨</td><td>3 吨</td></tr>
+      <tr><td class="mono">4</td><td>10 吨</td><td>4 吨</td></tr>
+    </tbody>
+  </table>
+  <p class="small">数字出自论文正文的算术例子。科斯要说明的不是“牛应赔多少”，而是：只要能自由谈判，无论判决养牛者赔偿还是判决农夫无权索赔，最终牛群规模会趋于一致。</p>
+  <h3>第四步：两种相反的权利初始界定，同一个结果</h3>
+  <p>情形 A：养牛者承担赔偿责任。他在决定增加第 3 头牛时，会把增加的谷物损失算进自己的成本；当边际牛肉收益低于边际成本，就停止扩群。情形 B：养牛者不负责任。农夫为了让他减牛，愿意付钱；这笔“不扩群”的报酬同样进入养牛者的成本计算。两边算的是同一笔账，只是钱流向相反。</p>
+  <div class="quote">
+    “有必要知道损害方是否对引起的损失负责，因为如果没有这种权利的初始界定，就不存在权利转让和重新组合的市场交易。但是，如果定价制度的运行毫无成本，最终的结果（产值最大化）是不受法律状况影响的。”
+    <span class="src">科斯《社会成本问题》，龚柏华、张乃根合译；据公开译文核对。</span>
+  </div>
+  <h3>第五步：四个真实判例的再解释</h3>
+  <p>科斯接着重读斯特奇斯诉布里奇曼（糖果商与医生）、库克诉福布斯、布赖思诉勒菲弗、巴斯诉雷戈里等案。他的读法始终是：法院判决只是确定了初始权利，只要交易成本足够低，当事人会自行重新安排权利；法院真正在决定的，是“谁有权做什么”。</p>
+  <h3>第六步：把交易成本请回来</h3>
+  <p>论文后半段承认：定价制度的运行并不免费。寻找交易对象、谈判、缔约、监督、执行，全都要成本。当交易成本高到谈判无法进行，权利的初始界定就会直接影响资源配置；这时就要比较市场交易、企业内部组织、政府管制三种方式的成本。科斯由此把“交易成本”变成了制度分析的核心变量。</p>
+  <div class="note dark">
+    <h3>别把科斯读成“市场万能”</h3>
+    <p>科斯批评的是<strong>不加比较就诉诸政府干预</strong>，不是主张政府永远不干预。他自己的判断是：只要政府管理的成本低于市场谈判的成本，政府管理就可能更有效。真正的主张是<strong>比较制度成本</strong>，而不是给市场或政府任一方的永久背书。</p>
+  </div>
+</section>
+
+<section id="s04">
+  <div class="sec-head"><span class="sec-no mono">04</span><h2>核心机制：权利、谈判与成本</h2><span class="hint">示意模型</span></div>
+  <p>把牛与谷物的例子抽象一层，就是科斯命题的最小结构：</p>
+  <figure>
+    <div class="figtitle">02 ｜ 从初始权利到最终配置</div>
+    <svg viewBox="0 0 960 330" role="img" aria-label="权利初始界定经由谈判与交易成本影响最终资源配置的流程">
+      <rect x="0" y="0" width="960" height="330" fill="#FBF9F3"/>
+      <rect x="30" y="110" width="190" height="70" fill="#EAE5D9" stroke="#C9C4B6"/>
+      <text x="125" y="138" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">初始权利界定</text>
+      <text x="125" y="164" text-anchor="middle" font-size="12" fill="#58635E">判给养牛者或农夫</text>
+      <line x1="220" y1="145" x2="290" y2="145" stroke="#2F5670" stroke-width="1.6" marker-end="url(#ar)"/>
+      <rect x="290" y="110" width="190" height="70" fill="#EAE5D9" stroke="#C9C4B6"/>
+      <text x="385" y="138" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">交易成本</text>
+      <text x="385" y="164" text-anchor="middle" font-size="12" fill="#58635E">为零 / 为正 / 极高</text>
+      <line x1="480" y1="145" x2="550" y2="145" stroke="#2F5670" stroke-width="1.6" marker-end="url(#ar)"/>
+      <rect x="550" y="52" width="190" height="70" fill="#F3F0E8" stroke="#2F5670"/>
+      <text x="645" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">交易成本为零</text>
+      <text x="645" y="106" text-anchor="middle" font-size="12" fill="#40504A">谈判成功 → 产值最大化</text>
+      <rect x="550" y="208" width="190" height="70" fill="#F3F0E8" stroke="#A8462E"/>
+      <text x="645" y="236" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">交易成本为正</text>
+      <text x="645" y="262" text-anchor="middle" font-size="12" fill="#40504A">初始界定影响结果</text>
+      <line x1="480" y1="145" x2="520" y2="145" stroke="#A8462E" stroke-width="1.6"/>
+      <line x1="520" y1="145" x2="520" y2="243" stroke="#A8462E" stroke-width="1.6" marker-end="url(#ar2)"/>
+      <rect x="770" y="52" width="160" height="70" fill="#12211D"/>
+      <text x="850" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#F3F0E8">结果不受影响</text>
+      <text x="850" y="104" text-anchor="middle" font-size="11" fill="#DCE4DF">科斯第一定理</text>
+      <rect x="770" y="208" width="160" height="70" fill="#12211D"/>
+      <text x="850" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#F3F0E8">比较制度成本</text>
+      <text x="850" y="260" text-anchor="middle" font-size="11" fill="#DCE4DF">科斯真正的关切</text>
+      <line x1="740" y1="87" x2="766" y2="87" stroke="#2F5670" stroke-width="1.6" marker-end="url(#ar)"/>
+      <line x1="740" y1="243" x2="766" y2="243" stroke="#A8462E" stroke-width="1.6" marker-end="url(#ar2)"/>
+    </svg>
+    <figcaption>示意模型。<b>要点</b>：只有交易成本为零那一支才得到“初始界定无关”的结论；科斯把主要篇幅留给了另一支。</figcaption>
+  </figure>
+</section>
+
+<section id="s05">
+  <div class="sec-head"><span class="sec-no mono">05</span><h2>意义：它改变了什么</h2><span class="hint">区分作者声称与后世评价</span></div>
+  <div class="grid g2">
+    <div class="card"><div class="lab">分析框架</div><h4>把“相互性”变成默认视角</h4><p>外部性不再是单向的加害—受害，而是双方争夺同一种用途。判断标准从“谁错了”变成“哪种安排避免更严重的损害”。</p></div>
+    <div class="card"><div class="lab">学科奠基</div><h4>法律经济学的起点</h4><p>科斯以法学家的态度读普通法判例，又以微观经济学指导分析。论文被视为法律经济学与制度经济学共同的源头文献之一。</p></div>
+    <div class="card"><div class="lab">概念工具</div><h4>交易成本成为核心变量</h4><p>制度的差异被还原为成本的差异。企业为何存在、法院如何判、政府是否介入，都可以在同一尺度上比较。</p></div>
+    <div class="card"><div class="lab">法律技术</div><h4>从责任规则转向财产规则</h4><p>思考外部性时，先问权力边界在哪里，再问当事人能否交易。侵权法与财产法被放进同一个分析框架。</p></div>
+  </div>
+  <p style="margin-top:22px">一层间接意义：<b>它让“市场失灵必须政府干预”不再是自动成立的推论</b>。论文迫使后来者说明：为什么私人谈判做不到，为什么政府干预成本更低。举证责任被调转了。</p>
+</section>
+
+<section id="s06">
+  <div class="sec-head"><span class="sec-no mono">06</span><h2>共识：哪些判断比较稳定</h2><span class="hint">非投票统计</span></div>
+  <div class="edition" style="border-left-color:var(--accent)">
+    <strong>口径说明｜</strong>此处的“共识”指多来源反复出现、少有直接反驳的判断，不是学界表决。凡只有单一来源的说法，一律放入“争议”或标明出处。
+  </div>
+  <table class="tbl-stack" style="margin-top:22px">
+    <thead><tr><th style="width:52px">序</th><th style="width:26%">共识条目</th><th>依据</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">01</td><td>外部性具有相互性</td><td>论文开篇的核心命题，中译与各类评介一致引用；“避免对乙的损害将会使甲遭受损害”。</td></tr>
+      <tr><td class="mono">02</td><td>权利界定是交易的前提</td><td>原文明确：“没有这种权利的初始界定，就不存在权利转让和重新组合的市场交易”。</td></tr>
+      <tr><td class="mono">03</td><td>交易成本是制度选择的关键变量</td><td>《法学与经济学杂志》论文后半段、诺奖获奖依据、法律经济学与制度经济学的后续文献均以此展开。</td></tr>
+      <tr><td class="mono">04</td><td>“科斯定理”不是科斯本人写下的命题</td><td>库特指出科斯从未将定理写成文字；施蒂格勒 1966 年《价格理论》首先使用这一名称；张五常转述科斯说引用他思想的人都不对。</td></tr>
+      <tr><td class="mono">05</td><td>论文开启了一条新研究纲领</td><td>多家书评与法学网站称其“引发各方面论争”“法律经济学的突破”，并直接推动案例定量研究。</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s07">
+  <div class="sec-head"><span class="sec-no mono">07</span><h2>争议：哪些部分还没被说服</h2><span class="hint">逐条标出质疑者</span></div>
+  <p class="lead">格式统一：<b>命题 → 质疑 → 我的判断</b>。引号内只放已核对的译文或文献原句；其余为转述。</p>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">01</span><span class="dt">零交易成本是不是不现实的假设</span><span class="tag">常见批评</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">交易成本为零时，权利初始界定不影响资源配置结果。这是教科书版的“科斯定理”。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">科斯本人承认这是很不现实的假设：“迄今所阐述的观点都假定交易费用是不存在的。当然，这是很不现实的假定。” 更关键的是，科斯设想零交易成本是为了批评“黑板经济学”，他真正要研究的是交易成本为正的真实世界。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">把科斯第一定理当成科斯的全部主张，是最普遍的误读。零成本世界是参照系，不是结论。</div></div>
+  </div>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">02</span><span class="dt">策略行为会不会让谈判必然失败</span><span class="tag">谈判理论</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">只要权利清楚、交易成本不高，当事人可以通过谈判达成有效率安排。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">谈判天然存在分配难题：合作有剩余，但如何分没有一致答案。理性谈判者会尽量多拿，误判对方决心就会破裂。现实里城市拆迁中的“钉子户”、工会罢工、劫持人质、房地产交易失败，都说明谈判并不自动成功。有评论把这概括为：科斯过于乐观，霍布斯过于悲观，现实在两者之间。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">这条批评针对的是“交易成本”这个标签过于笼统。把策略行为、信息不对称、人数规模分别建模，才是可检验的研究纲领。</div></div>
+  </div>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">03</span><span class="dt">收入分配效应被忽略了吗</span><span class="tag">分配正义</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">只要交易成本为零，不同产权初始分配不影响最终配置效率。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">批评者认为这忽视了收入分配：初始权利决定谁付钱给谁，即便最终资源配置相同，财富归属也完全不同。科斯在牛与谷物的例子里也承认，赔偿费的支付“不影响资源的配置，但会改变养牛者与农夫之间的收入和财富的分配”。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">科斯处理的是效率问题，不是分配问题。把两者分开是他的方法，不是他的疏漏；但把他的结论直接用于“权利如何分配”的规范争论，就越界了。</div></div>
+  </div>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">04</span><span class="dt">“交易成本”概念是否循环论证</span><span class="tag">概念批评</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">企业存在是因为市场交易成本太高；交易成本由企业内部组织与市场交易的成本比较决定。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">有批评认为这里存在循环：用交易成本解释企业，又用企业与市场比较界定交易成本。另有评论指出，外在性有时会通过扩大“交易成本”的定义被重新包装，使理论趋于同义反复。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">这是所有“成本”类概念的固有风险：定义过宽就不可证伪。读科斯时要盯住他有没有给出可观察、可比较的具体成本项。</div></div>
+  </div>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">05</span><span class="dt">科斯定理被施蒂格勒“讲歪”了吗</span><span class="tag">接受史</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">教科书通行表述：在完全竞争、交易成本为零时，私人成本与社会成本相等，初始产权不影响效率。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">库特说科斯本人从未把定理写成文字；第一个使用“科斯定理”一词的是施蒂格勒，其 1966 年表述为“在完全竞争条件下，私人成本与社会成本相等”。张五常转述科斯：引用他思想的人引用得都不对。另有评论指出，若交易成本只是“不太高”，并不能推出市场交易最优，因为企业或政府可能成本更低。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">读科斯原文比读“科斯定理”更安全。凡遇到“科斯说……”，先确认是说者转述还是原文。</div></div>
+  </div>
+</section>
+
+<section id="s08">
+  <div class="sec-head"><span class="sec-no mono">08</span><h2>怎么读 · 金句 · 来源</h2><span class="hint">收尾</span></div>
+  <div class="grid g3">
+    <div class="card"><div class="lab">适合谁</div><h4>想换一套看问题的人</h4><p>愿意把“谁对谁错”改写成“哪种安排成本更低”的读者。不适合只想找法条答案的人。</p></div>
+    <div class="card"><div class="lab">怎么读</div><h4>先读前四节</h4><p>相互性 → 牛与谷物 → 两种权利界定 → 交易成本。后半段判例可跳读，不影响主线。</p></div>
+    <div class="card"><div class="lab">警惕什么</div><h4>三个不要</h4><p>不要把零交易成本当现实；不要把科斯读成市场万能；不要把效率结论直接当分配正义。</p></div>
+  </div>
+  <h3>值得记住的两句</h3>
+  <p>① “必须决定的真正问题是，是允许甲损害乙，还是允许乙损害甲？关键在于避免较严重的损害。”<br>② “如果定价制度的运行毫无成本，最终的结果（产值最大化）是不受法律状况影响的。”<br><span class="small">两句均为龚柏华、张乃根合译本译文，据公开转载核对。</span></p>
+  <h3>来源栏</h3>
+  <ol class="sources">
+    <li>科斯《社会成本问题》，龚柏华、张乃根合译，公开全文转载。<a href="https://mp.weixin.qq.com/s?__biz=MzA3MDg2NDM5Ng==&amp;mid=2649955603&amp;idx=1&amp;sn=57e9094a92875450b5bc13c20a7761b1">原文</a></li>
+    <li>民商法律网：《社会成本问题》书评，含论文结构、算术例子与四案例清单。<a href="https://www.civillaw.com.cn/t?id=35868">原文</a></li>
+    <li>爱思想，柯华庆《科斯命题的博弈特征与法律实效主义》。<a href="https://www.aisixiang.com/data/68626.html">原文</a></li>
+    <li>湖南大学课件《产权理论与科斯定理》，含牛群—谷物损失表。<a href="http://kczxsp.hnu.edu.cn/upload/20160413122918908.pdf">原文</a></li>
+    <li>MBA 智库百科“科斯定理”，含批评综述与科斯关于交易费用的自述。<a href="https://wiki.mbalib.com/zh-tw/%E7%A7%91%E6%96%AF%E5%AE%9A%E7%90%86">原文</a></li>
+    <li>皮书数据库：《不能让西方产权理论误导中国国有企业产权改革》，含施蒂格勒命名与库特、张五常的转述。<a href="https://pssjk.bnu.edu.cn/databasedetail?SiteID=14&amp;contentId=2949997&amp;contentType=literature&amp;subLibID=">原文</a></li>
+    <li>台北大学《Coase Theorem and Its Discontents》，讨论教科书表述的误解。<a href="https://web.ntpu.edu.tw/~guan/courses/CoaseTheorem.pdf">原文</a></li>
+  </ol>
+  <p class="small">核对时间：2026-12-05。引文逐字核对所引公开译文；未取得原刊英文全文，凡涉及版本差异处已标明。</p>
+</section>
+
+</main>
+
+<div class="pager">
+  <a class="prev" href="posner.html"><span>上一篇 · 03</span><b>法律的经济分析</b></a>
+  <a class="next" href="sang.html"><span>下一篇 · 05</span><b>法律简史</b></a>
+</div>
+<footer><div class="wrap">《社会成本问题》读书笔记 · 整理于 2026-12-05 · 引文以所列公开译文为准；文中关系图为示意模型，非史实考证。</div></footer>
+<pre id="qcbox"></pre>
+
+<script src="notes.js" defer></script>
+
+</body>
+</html>

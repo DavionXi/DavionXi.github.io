@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DavionXi · 作品集</title>
-<meta name="description" content="DavionXi 的作品集：竖版长图、数据可视化与深度梳理。">
+<title>DavionXi · 作品集与读书笔记</title>
+<meta name="description" content="DavionXi 的作品集与读书笔记：竖版长图、法学经典笔记与数据可视化。">
 <meta name="theme-color" content="#0e0d0b">
 <style>
   :root {
@@ -48,8 +48,8 @@
   .eyebrow { font-size: 12px; letter-spacing: 0.44em; color: var(--gold); text-transform: uppercase; }
   .hero h1 { font-family: var(--latin); font-weight: 700; font-size: clamp(64px, 16vw, 196px); line-height: 0.95; letter-spacing: 0.01em; margin-top: 26px; }
   .hero .rule { width: 56px; height: 1px; border: 0; background: var(--gold); margin: 30px auto 26px; }
-  .tagline { font-family: var(--serif); font-size: clamp(17px, 2vw, 22px); letter-spacing: 0.12em; color: var(--ink); }
-  .meta { margin-top: 16px; font-size: 12px; letter-spacing: 0.32em; color: var(--dim); }
+  .tagline { font-family: var(--latin); font-style: italic; font-size: clamp(19px, 2.3vw, 27px); letter-spacing: 0.01em; color: var(--ink); }
+  .meta { margin-top: 18px; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--dim); }
 
   .works { max-width: 1160px; margin: 0 auto; padding: clamp(60px, 8vw, 96px) clamp(20px, 4vw, 40px) 24px; border-top: 1px solid var(--line); }
   .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 38px; }
@@ -67,26 +67,38 @@
   }
   .cover img {
     position: absolute; inset: 0; width: 100%; height: 100%;
-    object-fit: cover; opacity: 0;
+    object-fit: cover; object-position: center top; opacity: 0;
     transition: opacity 0.4s ease, transform 0.6s ease;
   }
   .card.has-img .cover img { opacity: 1; }
   .card.has-img .cover { cursor: zoom-in; }
   .card.has-img:hover .cover { border-color: rgba(200, 164, 92, 0.5); }
   .card.has-img:hover .cover img { transform: scale(1.03); }
-  .card:not(.has-img):hover .cover { border-color: rgba(200, 164, 92, 0.26); }
-  .slot {
-    display: flex; flex-direction: column; align-items: center; gap: 10px;
-    padding: 0 10px; text-align: center;
-    font-size: 11px; letter-spacing: 0.2em; color: rgba(236, 230, 217, 0.34);
-  }
-  .slot::before { content: "+"; font-family: var(--latin); font-size: 30px; line-height: 1; font-weight: 400; color: rgba(200, 164, 92, 0.55); }
-  .card.has-img .slot { display: none; }
 
   .cap { display: flex; gap: 12px; margin-top: 14px; align-items: flex-start; }
   .no { font-family: var(--latin); font-size: 12px; letter-spacing: 0.08em; color: var(--gold); padding-top: 3px; }
   .cap h3 { font-size: 15px; font-weight: 500; letter-spacing: 0.04em; color: var(--ink); line-height: 1.5; }
   .cap p { margin-top: 5px; font-size: 12px; letter-spacing: 0.08em; color: var(--dim); }
+  .more {
+    margin-left: auto; padding-top: 3px; white-space: nowrap;
+    font-size: 12px; letter-spacing: 0.08em; color: var(--gold); text-decoration: none;
+    border-bottom: 1px solid transparent; transition: border-color 0.2s;
+  }
+  .more:hover { border-color: var(--gold); }
+
+  .branch-card {
+    display: flex; align-items: center; justify-content: space-between; gap: 28px;
+    padding: 34px clamp(22px, 3vw, 42px);
+    border: 1px solid var(--line); border-radius: 4px;
+    background: linear-gradient(120deg, rgba(200, 164, 92, 0.07), rgba(200, 164, 92, 0) 55%);
+    text-decoration: none; color: var(--ink);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+  }
+  .branch-card:hover { border-color: rgba(200, 164, 92, 0.55); transform: translateY(-2px); }
+  .b-eyebrow { font-size: 11px; letter-spacing: 0.28em; color: var(--gold); text-transform: uppercase; }
+  .b-title { font-family: var(--serif); font-size: clamp(20px, 2.4vw, 28px); letter-spacing: 0.06em; line-height: 1.5; margin-top: 12px; }
+  .b-desc { margin-top: 12px; font-size: 13px; letter-spacing: 0.04em; line-height: 1.8; color: var(--muted); }
+  .branch-go { flex: 0 0 auto; font-size: 13px; letter-spacing: 0.14em; color: var(--gold); white-space: nowrap; }
 
   .site-foot { margin-top: 56px; border-top: 1px solid var(--line); padding: clamp(52px, 7vw, 80px) clamp(20px, 4vw, 40px) 34px; }
   .foot-in { max-width: 1160px; margin: 0 auto; display: flex; justify-content: space-between; gap: 36px; flex-wrap: wrap; }
@@ -127,9 +139,13 @@
   @media (max-width: 880px) {
     .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 16px; }
   }
+  @media (max-width: 640px) {
+    .branch-card { flex-direction: column; align-items: flex-start; gap: 18px; }
+  }
   @media (max-width: 520px) {
     .en { display: none; }
     .cap h3 { font-size: 14px; }
+    .more { font-size: 11px; }
   }
   @media (prefers-reduced-motion: no-preference) {
     @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
@@ -149,6 +165,7 @@
   <a class="mark" href="#top">DavionXi</a>
   <nav aria-label="主导航">
     <a href="#works">作品</a>
+    <a href="notes/index.html">读书笔记</a>
     <a href="#contact">联系</a>
   </nav>
 </header>
@@ -158,8 +175,8 @@
     <p class="eyebrow">Portfolio · 2027</p>
     <h1>DavionXi</h1>
     <hr class="rule">
-    <p class="tagline">把复杂的事，做成一张能看完的图。</p>
-    <p class="meta">竖版长图 · 数据可视化 · 深度梳理</p>
+    <p class="tagline">Dense ideas, made visible.</p>
+    <p class="meta">Visual essays · Data stories · Reading notes</p>
   </section>
 
   <section id="works" class="works" aria-labelledby="works-title">
@@ -170,30 +187,42 @@
     </div>
     <div class="grid">
       <article class="card">
-        <div class="cover"><img src="works/01.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="slot">放封面图 · works/01.jpg</span></div>
-        <div class="cap"><span class="no">01</span><div><h3>作品 01</h3><p>标题 · 年份 · 标签</p></div></div>
+        <div class="cover"><img src="works/01.png" alt="《法律的道德性》读书笔记长图" loading="lazy" onerror="this.remove()"></div>
+        <div class="cap"><span class="no">01</span><div><h3>法律的道德性</h3><p>富勒 · 法哲学</p></div><a class="more" href="notes/fuller.html">读全文 →</a></div>
       </article>
       <article class="card">
-        <div class="cover"><img src="works/02.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="slot">放封面图 · works/02.jpg</span></div>
-        <div class="cap"><span class="no">02</span><div><h3>作品 02</h3><p>标题 · 年份 · 标签</p></div></div>
+        <div class="cover"><img src="works/02.png" alt="《认真对待权利》读书笔记长图" loading="lazy" onerror="this.remove()"></div>
+        <div class="cap"><span class="no">02</span><div><h3>认真对待权利</h3><p>德沃金 · 法哲学</p></div><a class="more" href="notes/dworkin.html">读全文 →</a></div>
       </article>
       <article class="card">
-        <div class="cover"><img src="works/03.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="slot">放封面图 · works/03.jpg</span></div>
-        <div class="cap"><span class="no">03</span><div><h3>作品 03</h3><p>标题 · 年份 · 标签</p></div></div>
+        <div class="cover"><img src="works/03.png" alt="《法律的经济分析》读书笔记长图" loading="lazy" onerror="this.remove()"></div>
+        <div class="cap"><span class="no">03</span><div><h3>法律的经济分析</h3><p>波斯纳 · 法经济学</p></div><a class="more" href="notes/posner.html">读全文 →</a></div>
       </article>
       <article class="card">
-        <div class="cover"><img src="works/04.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="slot">放封面图 · works/04.jpg</span></div>
-        <div class="cap"><span class="no">04</span><div><h3>作品 04</h3><p>标题 · 年份 · 标签</p></div></div>
+        <div class="cover"><img src="works/04.png" alt="《社会成本问题》读书笔记长图" loading="lazy" onerror="this.remove()"></div>
+        <div class="cap"><span class="no">04</span><div><h3>社会成本问题</h3><p>科斯 · 法经济学</p></div><a class="more" href="notes/coase.html">读全文 →</a></div>
       </article>
       <article class="card">
-        <div class="cover"><img src="works/05.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="slot">放封面图 · works/05.jpg</span></div>
-        <div class="cap"><span class="no">05</span><div><h3>作品 05</h3><p>标题 · 年份 · 标签</p></div></div>
-      </article>
-      <article class="card">
-        <div class="cover"><img src="works/06.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="slot">放封面图 · works/06.jpg</span></div>
-        <div class="cap"><span class="no">06</span><div><h3>作品 06</h3><p>标题 · 年份 · 标签</p></div></div>
+        <div class="cover"><img src="works/05.png" alt="《法律简史》读书笔记长图" loading="lazy" onerror="this.remove()"></div>
+        <div class="cap"><span class="no">05</span><div><h3>法律简史</h3><p>桑本谦 · 法理学</p></div><a class="more" href="notes/sang.html">读全文 →</a></div>
       </article>
     </div>
+  </section>
+
+  <section id="notes" class="works" aria-labelledby="notes-title">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2 id="notes-title">读书笔记</h2>
+      <span class="en">Reading Notes</span>
+    </div>
+    <a class="branch-card" href="notes/index.html">
+      <div>
+        <p class="b-eyebrow">Five long reads</p>
+        <p class="b-title">法哲学与制度演化的五篇长笔记</p>
+        <p class="b-desc">富勒 · 德沃金 · 波斯纳 · 科斯 · 桑本谦——全文、手绘示意图、共识与争议逐条列出。</p>
+      </div>
+      <span class="branch-go">进入读书笔记 →</span>
+    </a>
   </section>
 </main>
 
@@ -235,7 +264,8 @@
       function mark() { card.classList.add('has-img'); }
       img.addEventListener('load', mark);
       if (img.complete && img.naturalWidth > 0) mark();
-      card.addEventListener('click', function () {
+      card.addEventListener('click', function (e) {
+        if (e.target.closest && e.target.closest('a')) return;
         if (!card.classList.contains('has-img')) return;
         lbImg.src = img.currentSrc || img.src;
         lb.hidden = false;

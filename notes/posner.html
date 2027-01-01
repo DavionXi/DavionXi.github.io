@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《法律的经济分析》读书笔记｜波斯纳</title>
+<meta name="description" content="波斯纳《法律的经济分析》读书笔记：效率、激励与财富最大化。">
+<meta name="theme-color" content="#F5F2EA">
+<link rel="stylesheet" href="notes.css">
+</head>
+<body style="--accent:#9B3B26">
+<div class="progress" id="progress"></div>
+<header>
+  <div class="wrap">
+    <a class="crumb" href="./index.html">读书笔记</a>
+    <div class="kicker mono">READING NOTES / 效率 · 激励 · 财富最大化</div>
+    <h1>法律的经济分析</h1>
+    <p class="subtitle">Economic Analysis of Law —— 理查德·A. 波斯纳 著</p>
+    <div class="meta sans"><span>作者：<b>理查德·A. 波斯纳</b>（Richard A. Posner）</span><span>初版：<b>1973 年</b>，Little, Brown and Company</span><span>再版：<b>1977 年第二版</b>，序言抬高实证分析位阶</span><span>地位：<b>法律经济学独立学科的奠基性教材</b></span></div>
+    <div class="edition"><strong>版本辨析｜</strong>这是教材式专著，不是论文集，也不是“用经济学分析几个法律问题”的短文合集。波斯纳在 1973 年做了一件更根本的事：用一个统一尺度重述全部普通法部门。本笔记以 1973 年初版与 1977 年第二版序言的公开讨论为依据。</div>
+  </div>
+</header>
+<nav><div class="wrap"><a href="#s01">01 速览</a><a href="#s02">02 骨架</a><a href="#s03">03 精读</a><a href="#s04">04 机制</a><a href="#s05">05 意义</a><a href="#s06">06 共识</a><a href="#s07">07 争议</a><a href="#s08">08 读法与来源</a></div></nav>
+<main class="wrap">
+
+<section id="s01">
+  <div class="sec-head"><span class="sec-no mono">01</span><h2>一句话速览</h2><span class="hint">先给结论</span></div>
+  <p class="lead">波斯纳做了一次法学里的“哥白尼式重述”：把法律规则看成<em>行为的隐含价格</em>，假定人们像对价格一样对法律作出反应，然后用<strong>财富最大化</strong>这把尺子，把财产、契约、侵权、刑法、家庭法逐个重新算一遍。</p>
+  <p>书里同时装着两个命题，批评者常把它们混为一谈：</p>
+  <div class="grid g2">
+    <div class="card"><div class="lab">实证命题</div><h4>普通法事实上是有效率的</h4><p>不是每个判例都完美，而是普通法教义的整体结构最好被理解为一种促进财富最大化的努力——无论法官是否意识到。</p></div>
+    <div class="card"><div class="lab">规范命题</div><h4>法律应当追求效率</h4><p>法官在普通法领域应以财富最大化为指引塑造规则。1977 年第二版序言把实证分析的位阶抬到了规范分析之上。</p></div>
+  </div>
+  <p class="small">“财富最大化”不是“效用最大化”。效用难以跨人比较；财富用<b>支付意愿</b>衡量，可观察、可估算。对应的效率标准是<b>卡尔多—希克斯效率</b>：赢家所得原则上足以补偿输家，补偿不必实际发生。</p>
+</section>
+
+<section id="s02">
+  <div class="sec-head"><span class="sec-no mono">02</span><h2>全书骨架：一个基座，五个部门</h2><span class="hint">手写 SVG · 示意模型</span></div>
+  <p>全书先建立经济推理的概念工具，再把普通法各部门依次翻译成同一套语言。下图是论证结构，不是目录复刻。</p>
+  <figure>
+    <div class="figtitle">01 ｜ 财富最大化作为共同基座</div>
+    <svg viewBox="0 0 960 450" role="img" aria-label="财富最大化基座向上支撑财产法契约法侵权法刑法与家庭法五个部门">
+      <rect x="0" y="0" width="960" height="450" fill="#FBF9F3"/>
+      <rect x="130" y="356" width="700" height="66" fill="#12211D"/>
+      <text x="480" y="384" text-anchor="middle" font-size="18" font-weight="700" fill="#F3F0E8">基座：财富最大化 = 支付意愿总量最大化</text>
+      <text x="480" y="408" text-anchor="middle" font-size="12" fill="#DCE4DF">方法论个人主义 · 理性选择 · 成本—收益 · 均衡</text>
+      <line x1="480" y1="356" x2="480" y2="326" stroke="#9B3B26" stroke-width="1.6"/>
+      <line x1="168" y1="326" x2="792" y2="326" stroke="#9B3B26" stroke-width="1.6"/>
+      <g stroke="#9B3B26" stroke-width="1.6">
+        <line x1="168" y1="326" x2="168" y2="300"/><line x1="324" y1="326" x2="324" y2="300"/>
+        <line x1="480" y1="326" x2="480" y2="300"/><line x1="636" y1="326" x2="636" y2="300"/>
+        <line x1="792" y1="326" x2="792" y2="300"/>
+      </g>
+      <g font-family="Songti SC, SimSun, serif" text-anchor="middle">
+        <rect x="88" y="226" width="160" height="74" fill="#EAE5D9" stroke="#C9C4B6"/>
+        <text x="168" y="254" font-size="16" font-weight="700" fill="#14231F">财产法</text>
+        <text x="168" y="280" font-size="12" fill="#40504A">公地悲剧 · 外部性内部化</text>
+        <rect x="244" y="226" width="160" height="74" fill="#EAE5D9" stroke="#C9C4B6"/>
+        <text x="324" y="254" font-size="16" font-weight="700" fill="#14231F">契约法</text>
+        <text x="324" y="280" font-size="12" fill="#40504A">履约激励 · 效率违约</text>
+        <rect x="400" y="226" width="160" height="74" fill="#EAE5D9" stroke="#C9C4B6"/>
+        <text x="480" y="254" font-size="16" font-weight="700" fill="#14231F">侵权法</text>
+        <text x="480" y="280" font-size="12" fill="#40504A">汉德公式 · 事故成本</text>
+        <rect x="556" y="226" width="160" height="74" fill="#EAE5D9" stroke="#C9C4B6"/>
+        <text x="636" y="254" font-size="16" font-weight="700" fill="#14231F">刑法</text>
+        <text x="636" y="280" font-size="12" fill="#40504A">违法定价 · 最优制裁</text>
+        <rect x="712" y="226" width="160" height="74" fill="#EAE5D9" stroke="#C9C4B6"/>
+        <text x="792" y="254" font-size="16" font-weight="700" fill="#14231F">家庭法</text>
+        <text x="792" y="280" font-size="12" fill="#40504A">婚姻解除 · 生育安排</text>
+      </g>
+      <g stroke="#9B3B26" stroke-width="1.6">
+        <line x1="168" y1="226" x2="168" y2="196"/><line x1="324" y1="226" x2="324" y2="196"/>
+        <line x1="480" y1="226" x2="480" y2="196"/><line x1="636" y1="226" x2="636" y2="196"/>
+        <line x1="792" y1="226" x2="792" y2="196"/>
+      </g>
+      <line x1="168" y1="196" x2="792" y2="196" stroke="#9B3B26" stroke-width="1.6"/>
+      <rect x="280" y="116" width="400" height="60" fill="#F3F0E8" stroke="#9B3B26"/>
+      <text x="480" y="146" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">规则改变的是行为的隐含价格</text>
+    </svg>
+    <figcaption>示意模型：按全书论证结构绘制。<b>要点</b>：波斯纳的野心是“没有任何法律领域原则上可以豁免于经济分析”。</figcaption>
+  </figure>
+</section>
+
+<section id="s03">
+  <div class="sec-head"><span class="sec-no mono">03</span><h2>逐部分精读</h2><span class="hint">按部门法展开</span></div>
+  <h3>第一篇：概念工具</h3>
+  <p>价值、效用、效率，以及法律的实证与规范经济分析。波斯纳刻意用“财富”替换“效用”：前者可以用支付意愿近似测量，后者无法跨人际比较。这一步换来了可操作性，也换来了道德上的可攻击性。</p>
+  <h3>财产法：何时创设财产权</h3>
+  <p>核心问题是公地悲剧与不相容使用。把外部成本内部化，让最珍视权利的人取得权利——这就是波斯纳版的“权利配置”命题，可追溯到科斯，但被推得更远。</p>
+  <h3>契约法：违约是一种激励问题</h3>
+  <p>约因、错误、欺诈、胁迫、实际履行与损害赔偿的选择，都被放进激励框架重看。最有挑衅性的是效率违约：</p>
+  <div class="quote">
+    “在有些情况下，一方当事人可能会仅仅由于他违约的收益将超出他履约的预期收益而去冒违约的风险。如果他的违约收益也将超过他方履约的预期收益，并且对预期收益损失的损害赔偿是有限的，那就有违约的激励了。但存在这种激励是应该的。”
+    <span class="src">波斯纳《法律的经济分析》，转引自《效率违约理论文献综述》；据公开文献核对。</span>
+  </div>
+  <p>这句话把“合约必守”的道德命题改写成“什么条件下违约对社会总量更好”。它也是本书最常被引来批评的一段。</p>
+  <h3>侵权法：汉德公式</h3>
+  <p>美国诉卡罗尔拖船公司案中，汉德法官提出：当预防成本 B 小于事故概率 P 与损害程度 L 的乘积时，未采取预防措施即为过失。波斯纳说，汉德写下公式时未必自觉，但它实际上是一个经济学判断。</p>
+  <h3>刑法：惩罚是对违法行为的定价</h3>
+  <p>最优制裁不是报应的程度，而是使犯罪净损失、侦查成本与惩罚成本之和最小的严厉水平。这条路径上接贝克尔的犯罪经济学。提高刑罚或提高破案率都会减少犯罪数量——这是全书最容易引起道德反弹的推论之一。</p>
+  <h3>家庭法与性规制</h3>
+  <p>婚姻的成立与解除、生育、亲权、人口政策，被作为家庭生产与资源配置问题处理。这一章在 1973 年极具挑衅性，也恰恰证明纲领的野心：没有哪个法律部门能被预先豁免。</p>
+  <div class="note dark">
+    <h3>读这本书的关键区分</h3>
+    <p>波斯纳的两句话常被混用：<strong>“法律事实上遵循效率”</strong>是可用经验检验的实证主张；<strong>“法律应当遵循效率”</strong>是价值主张。反驳后者不等于驳倒前者，证明前者也不等于证成后者。读的时候随时问自己：这一段在做哪种论证？</p>
+  </div>
+</section>
+
+<section id="s04">
+  <div class="sec-head"><span class="sec-no mono">04</span><h2>核心机制：B &lt; PL 与最优威慑</h2><span class="hint">示意模型</span></div>
+  <p>汉德公式是全书最直观的一块：把“过失”改写成一个不等式。</p>
+  <figure>
+    <div class="figtitle">02 ｜ 预防成本与预期事故损失</div>
+    <svg viewBox="0 0 960 300" role="img" aria-label="汉德公式中预防成本B与预期事故损失PL的比较">
+      <rect x="0" y="0" width="960" height="300" fill="#FBF9F3"/>
+      <line x1="80" y1="206" x2="880" y2="206" stroke="#14231F" stroke-width="2"/>
+      <path d="M880 206 l-12 -6 l0 12 z" fill="#14231F"/>
+      <text x="80" y="176" font-size="13" fill="#58635E">预防投入低</text>
+      <text x="880" y="176" text-anchor="end" font-size="13" fill="#58635E">预防投入高 →</text>
+      <line x1="240" y1="196" x2="240" y2="216" stroke="#14231F" stroke-width="1.5"/>
+      <line x1="640" y1="196" x2="640" y2="216" stroke="#9B3B26" stroke-width="1.5"/>
+      <circle cx="640" cy="206" r="5" fill="#9B3B26"/>
+      <text x="640" y="242" text-anchor="middle" font-size="13" fill="#9B3B26" font-weight="700">B = P × L</text>
+      <text x="240" y="242" text-anchor="middle" font-size="13" fill="#14231F">B &lt; P × L</text>
+      <rect x="110" y="52" width="300" height="80" fill="#EAE5D9" stroke="#C9C4B6"/>
+      <text x="260" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#14231F">未采取预防 → 有过失</text>
+      <text x="260" y="106" text-anchor="middle" font-size="12" fill="#40504A">预防比事故更便宜</text>
+      <rect x="550" y="52" width="300" height="80" fill="#12211D"/>
+      <text x="700" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#F3F0E8">未采取预防 → 无过失</text>
+      <text x="700" y="106" text-anchor="middle" font-size="12" fill="#DCE4DF">预防比事故更贵</text>
+      <text x="480" y="280" text-anchor="middle" font-size="12" fill="#58635E">B = 预防成本　P = 事故概率　L = 损害程度；临界点由经验估算，不是精确数值</text>
+    </svg>
+    <figcaption>示意模型：不按真实案件比例绘制。<b>要点</b>：波斯纳说普通法中的“合理性”“过错”“近因”，往往是在用另一套词汇做成本比较。</figcaption>
+  </figure>
+</section>
+
+<section id="s05">
+  <div class="sec-head"><span class="sec-no mono">05</span><h2>意义：它改变了什么</h2><span class="hint">区分作者声称与后世评价</span></div>
+  <div class="grid g2">
+    <div class="card"><div class="lab">学科建制</div><h4>浇筑了法律经济学的基座</h4><p>第一部对整个法律领域作系统处理的综合性论著。到 1970 年代末，课程进入美国法学院核心课表，期刊、学会、会议随之扩散。</p></div>
+    <div class="card"><div class="lab">分析工具</div><h4>把规则翻译成价格</h4><p>法律不再只是宣示，而要问它使什么样的行为组合趋于稳定。理性选择、激励分析、均衡成为可迁移的工具包。</p></div>
+    <div class="card"><div class="lab">可检验性</div><h4>实证命题可以被反驳</h4><p>“普通法是否有效率”是经验问题。博弈论、行为经济学、计量研究都在这座基座上展开，包括修正它。</p></div>
+    <div class="card"><div class="lab">公共讨论</div><h4>逼出反面论证</h4><p>正因为这本书把效率推到极端，德沃金、卡拉布雷西等人才必须把权利、分配、道德极限说清楚。</p></div>
+  </div>
+</section>
+
+<section id="s06">
+  <div class="sec-head"><span class="sec-no mono">06</span><h2>共识：哪些判断比较稳定</h2><span class="hint">非投票统计</span></div>
+  <div class="edition" style="border-left-color:var(--accent)">
+    <strong>口径说明｜</strong>“共识”指多来源反复出现、少有直接反驳的判断。凡单一来源的说法放入“争议”或标明出处。
+  </div>
+  <table class="tbl-stack" style="margin-top:22px">
+    <thead><tr><th style="width:52px">序</th><th style="width:26%">共识条目</th><th>依据</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">01</td><td>它是法律经济学的经典与奠基教材</td><td>北大《中外法学》相关评析称其“被公认为是法律经济学的经典之作”；多篇评论称其标志学科正式确立。</td></tr>
+      <tr><td class="mono">02</td><td>核心尺度是财富最大化而非效用最大化</td><td>1973 年文本与 1977 年序言的讨论一致；以支付意愿衡量，对应卡尔多—希克斯效率。</td></tr>
+      <tr><td class="mono">03</td><td>实证命题与规范命题并存且常被混淆</td><td>支持者与批评者都承认这一区分的存在，分歧在于能否真正分开。</td></tr>
+      <tr><td class="mono">04</td><td>汉德公式与效率违约是全书最有辨识度的两个应用</td><td>侵权法与契约法部分的代表论点，被后续文献反复讨论。</td></tr>
+      <tr><td class="mono">05</td><td>道德与分配是主要攻击面</td><td>德沃金、卡拉布雷西及国内批判性研究均从不同角度指向这一点。</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s07">
+  <div class="sec-head"><span class="sec-no mono">07</span><h2>争议：哪些部分还没被说服</h2><span class="hint">逐条标出质疑者</span></div>
+  <p class="lead">格式：<b>命题 → 谁在质疑 → 质疑什么 → 我的判断</b>。引号内只放已核对的逐字引文。</p>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">01</span><span class="dt">财富最大化能否充当正义标准</span><span class="tag">德沃金</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">以支付意愿衡量的社会总财富最大化，可以作为法律规则好坏的尺度。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">德沃金在《财富是不是一种价值?》（1980）中诘难：财富最大化本身无法说明“为什么拥有更多财富就是好的”。他举阿加莎与乔治爵士的例子：若劳动权利最初分配给乔治爵士，阿加莎就处于奴隶地位；权利归她自己，她可能选择少写小说。波斯纳回应说，只要自由状态下阿加莎能生产更多，财富最大化最终仍会导向自由；批评者指出这恰恰承认道德结论依赖于交易成本的估算。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">这是针对全书基座的最强批评。把“能增加总财富”当成“应当”，中间缺一个独立的规范论证。</div></div>
+  </div>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">02</span><span class="dt">“道德怪物”与奴隶制潜力</span><span class="tag">道德极限</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">效率是判定公共政策的重要尺度。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">若财富最大化是唯一尺度，原则上可以为严重不义制度辩护，只要总财富增加。波斯纳本人也承认，财富最大化“认可奴隶制的潜力”与美国人的道德直觉相悖。此后他逐步从作为正义标准的财富最大化退回更宽泛的实用主义立场。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">作者后来的退回既是自我修正，也等于承认基座需要外部的规范约束。</div></div>
+  </div>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">03</span><span class="dt">分配正义被排除在尺度之外</span><span class="tag">卡拉布雷西</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">财富最大化只关心总量，不关心谁得到什么。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">卡拉布雷西主张效率不应作为终极目标，而应与分配正义等社会目标放在同一个“混合体系”里追求：效率是路径，不是终点。为波斯纳辩护的人说财富最大化承诺的是“机会意义上的平等”，但这一辩护也承认它不承诺任何关于分配格局的判断。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">这是尺度本身的边界，不是计算失误。用它回答“总量”可以，用它回答“谁该得”不行。</div></div>
+  </div>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">04</span><span class="dt">实证分析是不是伪装成科学的规范判断</span><span class="tag">方法论</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">普通法教义的整体结构最好被理解为促进财富最大化的努力，法官未必自觉。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">批评者认为，所谓“实证”分析不过是用伪科学语言把规范判断重新包装。国内研究指出，波斯纳把法学变成经济学，正确法律答案与正确经济决定被说成同义；并以卖淫合法化为例说明，增减变量即可对同一问题得出相反结论，显示财富最大化的结论可被操纵。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">可检验性是这本教材的优点，也是软肋。变量选择不透明时，“算出来”的结论并不比直觉更可靠。</div></div>
+  </div>
+
+  <div class="dispute">
+    <div class="dh"><span class="dn mono">05</span><span class="dt">理性人假设与“反道德性”指责</span><span class="tag">行为经济学 / 意识形态批评</span></div>
+    <div class="row"><div class="k">命题</div><div class="v">人们在非市场决策时也是理性地追求自我利益最大化者。</div></div>
+    <div class="row"><div class="k">质疑</div><div class="v">后来的行为经济学修正了完全理性假设；马克思主义视角的研究则把波斯纳的效率标准读作“资本逻辑”与“剩余价值最大化”，批评其反道德性与意识形态性。国内Younger学者也指出，法经济学“劫贫济富”的指控虽激烈，但确实指向尺度本身的价值负载。</div></div>
+    <div class="row judge"><div class="k">我的判断</div><div class="v">这些批评的强弱不一：行为科学的修正是可检验的，意识形态定性则更多是立场宣示。读的时候要分开。</div></div>
+  </div>
+</section>
+
+<section id="s08">
+  <div class="sec-head"><span class="sec-no mono">08</span><h2>怎么读 · 金句 · 来源</h2><span class="hint">收尾</span></div>
+  <div class="grid g3">
+    <div class="card"><div class="lab">适合谁</div><h4>愿意被冒犯的人</h4><p>想看一个统一尺度能把法律重述到什么程度。不适合把“效率”当作天然不正当词的人。</p></div>
+    <div class="card"><div class="lab">怎么读</div><h4>先读概念篇 + 侵权 + 契约</h4><p>掌握财富最大化与两个命题，再看汉德公式、效率违约；家庭法可跳读。每章都问：这是实证还是规范？</p></div>
+    <div class="card"><div class="lab">警惕什么</div><h4>三个不要</h4><p>不要把卡尔多—希克斯补偿当成真实补偿；不要忽略分配；不要把“有效率”当成“正当”。</p></div>
+  </div>
+  <h3>值得记住的三句</h3>
+  <p>① 财富最大化以支付意愿衡量，不是以幸福衡量。<br>② 规则改变的是行为的隐含价格。<br>③ 实证命题“普通法有效率”与规范命题“法律应当有效率”不是同一句话。<br><span class="small">①③ 据公开评析转述；不是逐字引文。</span></p>
+  <h3>来源栏</h3>
+  <ol class="sources">
+    <li>《法律的经济分析》1973：一次学科基座的浇筑，含初版与 1977 年第二版序言、结构、德沃金批评与文献表。<a href="https://mp.weixin.qq.com/s?__biz=Mzk1NzE2ODc2NQ==&amp;mid=2247486686&amp;idx=1&amp;sn=d1152a5cb97eccf32118eac05e3e2444">原文</a></li>
+    <li>《中外法学》：《法律的经济分析方法评判》，含德沃金、马老一等批评。<a href="http://www.lawlib.zju.edu.cn/attachments/Achievement/%E6%B3%95%E5%BE%8B%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95%E8%AF%84%E5%88%A4.pdf">原文</a></li>
+    <li>北京大学：《效益与公平之间——波斯纳的法律经济学思想评析》。<a href="http://ccj.pku.edu.cn/Article/DownLoad?id=271013712">原文</a></li>
+    <li>《效率违约理论文献综述》，含波斯纳效率违约论断的引文。<a href="https://www.sinoss.net/uploadfile/2015/0522/20150522125102521.pdf">原文</a></li>
+    <li>中国社会科学网：《法经济学理论功效辨析》，含科斯、波斯纳、卡拉布雷西与汉德公式脉络。<a href="https://www.cssn.cn/fx/flx/202210/t20221024_5553258.shtml">原文</a></li>
+    <li>国家学术搜索：《法的资本逻辑——波斯纳法律经济学研究》。<a href="https://search.napstic.cn/literature/degree/0620120200134094">原文</a></li>
+  </ol>
+  <p class="small">核对时间：2026-12-05。书名年份以所引评析为准（1973 年初版，1977 年第二版）；未取得英文原书，涉及译文处已标注来源。</p>
+</section>
+
+</main>
+
+<div class="pager">
+  <a class="prev" href="dworkin.html"><span>上一篇 · 02</span><b>认真对待权利</b></a>
+  <a class="next" href="coase.html"><span>下一篇 · 04</span><b>社会成本问题</b></a>
+</div>
+<footer><div class="wrap">《法律的经济分析》读书笔记 · 整理于 2026-12-05 · 引文以所列公开文献为准；图中关系为示意模型，非史实考证。</div></footer>
+<pre id="qcbox"></pre>
+
+<script src="notes.js" defer></script>
+
+</body>
+</html>
